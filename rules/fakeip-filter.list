@@ -55,7 +55,6 @@
 +.ntp.t.ring.gr.jp
 +.ntp.tohoku.ac.jp
 +.ntp.tut.ac.jp
-+.ntp.ufe.cz
 +.ntp0.ring.gr.jp
 +.ntp1.jst.mfeed.ad.jp
 +.ntp1.plala.or.jp
@@ -86,7 +85,6 @@
 +.stun.*.*.*.*.*
 +.test
 +.time.edu.cn
-+.time.nrc.ca
 +.uu.163.com
 +.wargaming.net
 +.wggames.cn
@@ -119,12 +117,9 @@ mobileoc.music.tc.qq.com
 music.taihe.com
 musicapi.taihe.com
 na.b.g-tun.com
-ntp-b.nist.gov
-ntp-c.colorado.edu
-ntp-d.nist.gov
-ntp-wwv.nist.gov
 ntp.*.com
 ntp.time.nl
+ntp.ufe.cz
 ntp0.ntp-servers.net
 ntp1.*.com
 ntp1.ntp-servers.net
@@ -156,6 +151,7 @@ shark007.net
 songsearch.kugou.com
 static.adtidy.org
 staticauth.openrelay.metered.ca
+stdtime.gov.hk
 streamoc.music.tc.qq.com
 stun01.sipphone.com
 stun1.faktortel.com.au
@@ -191,7 +187,12 @@ time.*.com
 time.*.edu.cn
 time.*.gov
 time.amazonaws.cn
+time.chu.nrc.ca
+time.hko.hk
 time.izatcloud.net
+time.nrc.ca
+time.smg.gov.mo
+time.ufe.cz
 time.xtracloud.net
 time1.*.com
 time1.cloud.tencent.com
@@ -202,11 +203,7 @@ time5.*.com
 time6.*.com
 time7.*.com
 trackercdn.kugou.com
-ut1-time.colorado.edu
 ut1-wwv.nist.gov
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
 xbox.*.*.microsoft.com
 xbox.*.microsoft.com
 xnotify.xboxlive.com
